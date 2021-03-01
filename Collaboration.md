@@ -6,7 +6,7 @@ Since the topic we got was something all of us were interested in our goal for t
 | ------------- | ------------- |
 | Breana Valentovish  | Writing, creativity, researching  |
 | Krishni Jumani  | Technical skills, coordination between the team  ||
-| Esha Gupta  | Writing, organization |
+| Esha Gupta  | Writing, organization, creative brainstorming |
 | Cionna Sharpe  | Incorporate ideas, collaborative |
 
 **Communication Norms**\
