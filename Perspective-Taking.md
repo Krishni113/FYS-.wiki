@@ -19,4 +19,4 @@ There are 2 audiences for the Iranian perspective. First are international suppo
 
 “Still, many Iranians and human rights activists on Tuesday blamed FIFA for not taking a stronger stand against the ban. International soccer stars said in Twitter posts that FIFA should step up and enforce its regulations banning member countries from discriminating on the basis of gender and race.” (NY Times)
 
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.nytimes.com%2F2019%2F09%2F10%2Fworld%2Fmiddleeast%2Firan-women-sports-sahar-khodayari.html&psig=AOvVaw2yo64XDARVnYQqchNQlF8b&ust=1614665255176000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCLDX2fu2ju8CFQAAAAAdAAAAABAD)
+
