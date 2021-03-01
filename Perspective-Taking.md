@@ -19,4 +19,5 @@ There are 2 audiences for the Iranian perspective. First are international suppo
 
 “Still, many Iranians and human rights activists on Tuesday blamed FIFA for not taking a stronger stand against the ban. International soccer stars said in Twitter posts that FIFA should step up and enforce its regulations banning member countries from discriminating on the basis of gender and race.” (NY Times)
 
+<img width="593" alt="Screenshot 2021-03-01 at 3 09 14 AM" src="https://user-images.githubusercontent.com/78928897/109469060-84868680-7a3b-11eb-92f4-a650536f6b37.png">
 
