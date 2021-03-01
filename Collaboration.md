@@ -1,4 +1,4 @@
-**Team Objective**
+**Team Objective**\
 Since the topic we got was something all of us were interested in our goal for this project was to learn more about it expand our knowledge in the field of sports and culture. We all also wanted a grade of A in the class and hence we would work accordingly to achieve these goals. 
 
 **Individual Strengths**
