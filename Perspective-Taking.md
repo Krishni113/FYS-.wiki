@@ -23,3 +23,6 @@ There are 2 audiences for the Iranian perspective. First are international suppo
 
 <img width="593" alt="Screenshot 2021-03-01 at 3 09 14 AM" src="https://user-images.githubusercontent.com/78928897/109469060-84868680-7a3b-11eb-92f4-a650536f6b37.png">
 
+***
+***Main Sources***\
+https://www.nytimes.com/2019/09/10/world/middleeast/iran-women-sports-sahar-khodayari.html
