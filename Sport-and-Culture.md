@@ -1,2 +1,0 @@
-# Sport and Culture
-
