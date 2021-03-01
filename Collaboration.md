@@ -12,4 +12,18 @@ Since the topic we got was something all of us were interested in our goal for t
 **Communication Norms**\
 The standard communication our group used was via a group chat on GroupMe. Prompt replies and joining group calls on time were appreciated but if it was not possible there were no penalties. Our team spoke about work and coordinated on the group chat and on zoom calls. The expected response time was 2-3 hours, but we finished most of the discussions and coordination for work and the next zoom call on calls itself. We kept track of each other's work on a common google document where we made comments and added points we wanted to include. There is no ‘leader’ of the group as a whole - rather, each aspect of the project is managed by one member. (For instance - Krishni is taking care of the technical aspects of GitHub, Esha and Breanna are responsible for writing out and compiling research, Cionna is managing raw research and brainstorming)
 
-**
+**Deliverables and Deadlines**
+The research for the first two pages was due by Friday and research for the next two by Sunday. The first post is due March 2nd and we met Wednesday 2/24, Friday 2/26, Sunday 2/28 on zoom. 
+
+**Reporting Plan / Trouble-Shooting Guidelines**
+What are your expectations for attendance and timeliness to team meetings? Each of us should attempt to come to every meeting, but also to accommodate others’ schedules. 
+
+How will you manage a team member not attending a meeting or coming late to a meeting? Fill them in on what they missed.
+
+How will you manage late work? Either send reminders on the group or reallocate work if time does not permit. 
+
+How will you ensure that poor quality work is not turned in by your team? Collectively go over the research and content before putting it down on the GitHub
+
+How will you handle responding to a peer whose work you deem is poor quality? Either specifically ask them to improve on that aspect of their work, or reallocate work so that it better plays to our strengths.
+
+How will you resolve conflicts in your team? During the course of our project we were lucky enough to not have conflicts in our group but we hit a few bumps on the way. While finalising on some of the ideas we had longer discussions but we ended up including everyone’s ideas and compromised too. 
