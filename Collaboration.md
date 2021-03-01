@@ -4,7 +4,7 @@ Since the topic we got was something all of us were interested in our goal for t
 **Individual Strengths**
 | Team Member  | Strength |
 | ------------- | ------------- |
-| Breana Valentovish  | Ideas and innovation  |
+| Breana Valentovish  | Writing, creativity, researching  |
 | Krishni Jumani  | Technical skills, coordination between the team  ||
 | Esha Gupta  | Writing, organization |
 | Cionna Sharpe  | Incorporate ideas, collaborative |
