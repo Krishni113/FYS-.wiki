@@ -2,7 +2,7 @@ This project will focus on the ban in Iran against women attending soccer matche
 
 ***
 
-<img width="384" alt="Screenshot 2021-03-01 at 2 57 48 AM" src="https://user-images.githubusercontent.com/78928897/109468119-26a56f00-7a3a-11eb-8e9e-637e6a6a80ff.png">
+<img width="384" alt="Screenshot 2021-03-01 at 2 57 48 AM" src="https://user-images.githubusercontent.com/78928897/109468119-26a56f00-7a3a-11eb-8e9e-637e6a6a80ff.png">\
 bluegirl - An Artist’s Depiction of Sahar Khoyadri
 
 ***
