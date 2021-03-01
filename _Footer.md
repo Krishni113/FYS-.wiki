@@ -1,5 +1,7 @@
 ## Sport and Culture 
 What is the sport controversy that your project is focusing upon? 
+
+***
 In our project, the sport controversy that we are focusing on is the banning of Iranian women from participating in the watching of soccer tournaments.
 
 What role does culture have in the controversy? 
