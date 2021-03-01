@@ -3,7 +3,7 @@ This project will focus on the ban in Iran against women attending soccer matche
 ***
 
 <img width="384" alt="Screenshot 2021-03-01 at 2 57 48 AM" src="https://user-images.githubusercontent.com/78928897/109468119-26a56f00-7a3a-11eb-8e9e-637e6a6a80ff.png">
-#bluegirl - An Artist’s Depiction of Sahar Khoyadri
+bluegirl - An Artist’s Depiction of Sahar Khoyadri
 
 And yet, one can argue that at the heart of this controversy lies so much more than sports. The Iranian government has extremely regressive laws for its women, which have severe consequences if they are not followed. In this case, the culture has a rule against allowing females to watch soccer in the stadium which has sparked the controversy - as the “only ‘crime’ was being a woman in a country where women face discrimination that is entrenched in law and plays out in the most horrific ways imaginable in every area of their lives, even sports.”
 “As a teenager, I even contemplated going to the stadium disguised as a boy.” writes Yeganeh Rezaian for the Washington Post in an opinion article about this controversy. 
