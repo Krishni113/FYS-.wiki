@@ -1,5 +1,7 @@
 This project will focus on the ban in Iran against women attending soccer matches in stadiums. Implemented in 1981 by hard line conservative authorities in Iran, the ban is something that has caught the attention of global bodies like FIFA and the Human Rights Watch. The ban attracted global attention after the 2006 film ‘Offside’ which followed women disguised as men as they attempted to sneak into stadiums. However, it was only after a soccer fan, Sahar Khoyadri, set herself on fire in 2019 in protest that the ban had generated enough international backlash that it had to be lifted. 
 
+***
+
 <img width="384" alt="Screenshot 2021-03-01 at 2 57 48 AM" src="https://user-images.githubusercontent.com/78928897/109468119-26a56f00-7a3a-11eb-8e9e-637e6a6a80ff.png">
 #bluegirl - An Artist’s Depiction of Sahar Khoyadri
 
