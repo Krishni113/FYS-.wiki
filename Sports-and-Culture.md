@@ -20,6 +20,12 @@ While now women are allowed to go to stadiums and watch soccer games, this issue
 We know that the Iranian culture is hard-line conservative and this is what prohibited womens attendance to not only soccer but volleyball and basketball as well. Segregation of gender is still very prominent and even once women were allowed inside the stadium they still were in seperate seats from the men.
 Additionally, there are many stakeholders and multiple perspectives from which one can examine this controversy, that span from women’s rights activists and protestors within Iran to large global bodies that have made statements about the ban - and each of these viewpoints offer a rich vein of ideas that one might explore through the medium of virtual reality. 
 
+***
 
+***Main Sources***
+* https://www.nytimes.com/2019/09/10/world/middleeast/iran-women-sports-sahar-khodayari.html\
+* https://www.npr.org/templates/story/story.php?storyId=9112134\
+* https://time.com/5683512/fifa-women-iran-football/\
+* https://www.espn.com/espys/story/_/id/29324440/iranian-women-were-banned-soccer-stadiums-40-years-maryam-shojaei-fought-fix-that\
 
 
