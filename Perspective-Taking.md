@@ -1,5 +1,3 @@
-****Perspecting-taking****
-
 What are the various sides of the story? 
 There is a dominant and counter narrative in this story occurring in Iran. The dominant narrative throughout history has been that sports are mostly for men and that women shouldn't be allowed to play or watch them because they are not seen as equal. The counter-narrative begins with people who disagree with these laws and rules. They begin to voice their opinions in ways of protests and campaigns. The counter-narrative is mostly made up of women who think the Iranian government is in the wrong for gender discrimination. 
 
