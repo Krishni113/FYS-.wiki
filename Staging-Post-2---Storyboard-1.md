@@ -11,4 +11,5 @@
 
 This storyboard explores two perspectives - firstly, that of a woman in Iran, and the differences in human rights available to her as compared to her male counterparts, through the medium of sport. The second perspective is a global perspective, represented by the man they have the conversation with. The two central arguments are that of whose responsibility it is to fight against the hierarchy and who could have more impact - women like the character, or international bodies, and the realisation on the part of the foreign man that Iranian women aren’t as passive as the media makes them out to be. 
 The main stakeholders in this storyboard are the main character and her friend, who have the most to gain from their act of rebellion, as well as the most to lose. 
-See below rough sketches of how we visualise some of the scenes:
+See below rough sketches of how we visualise some of the scenes: <br/>
+<img width="467" alt="Screenshot 2021-03-24 at 11 57 57 AM" src="https://user-images.githubusercontent.com/78928897/112341879-2e9eaa80-8c98-11eb-9379-19e6f7f37de3.png">
