@@ -15,3 +15,4 @@ Initially, we did face a few conflicts but they were resolved with the intervent
 22nd April - Final check and submittng SP3 (Krishni and Cionna)<br/>
 
 **Team De-Brief from SP2** <br/>
+The things that went well mainly remained the same - discussing and evaluating sections together, dividing work on the basis of our strengths and weaknesses, and remaining affecting while working as a group. For the weaknesses addressed last time, we tried to distribute the work more evenly and make complete use of each group member. We made sure everyone would be available for team meetings which enabled everyone to contribute well. We aspired to continue the discussions we had about things outside of the classroom work, which built the team’s bond and made it fun to work with one another. Staging post 2 allowed us to dive deeper into what we learned in staging post 1 which helped us expand our knowledge about the issue and also build on the skills we developed last time.
