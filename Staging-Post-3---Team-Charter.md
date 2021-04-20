@@ -30,3 +30,6 @@ Creative teams aim to produce unique and interesting material in their projects.
 
 **How do Creative Teams Work with Stakeholders?** <br/>
 Creative teams would want to cater their best ideas and products to their stakeholders, hence they would work as hard as they could in order to achieve this goal. They would build upon the original idea and add their own contributions to enhance the product/idea at hand. 
+
+**Meet the Team!**<br/>
+<img width="816" alt="Screenshot 2021-04-18 at 4 06 07 PM" src="https://user-images.githubusercontent.com/78928897/115446067-a9e67400-a1e4-11eb-94a7-8752baefd8eb.png">
