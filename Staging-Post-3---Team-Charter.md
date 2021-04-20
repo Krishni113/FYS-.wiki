@@ -5,3 +5,13 @@ After doing 2 staging posts together, our group was now more thorough with the s
 Our group maintained a GroupMe Chat where we communicated with each other and decided on meeting times. Extensive discussions about the material were done on zoom meetings/in person. The communication became more effective with time as we started to adjust to our team members better. 
 
 **Resolving Problems**<br/>
+Initially, we did face a few conflicts but they were resolved with the intervention of professors and discussions among our group. We avoided facing any other problems as we communicated with our group well, for example, Esha had a very busy week so after she finished her work she informed the group that she might not be as involved with the other aspects of the project. 
+
+**The Workflow**<br/>
+18th April - Complete the primary deliverables (Esha and Breanna) <br/>
+19th April - Updating the Team Charter (Krishni)<br/>
+20th April - Updating and incorporating the feedback (Breanna) <br/>
+21st April - Updating the GitHub Page (Krishni) <br/>
+22nd April - Final check and submittng SP3 (Krishni and Cionna)<br/>
+
+**Team De-Brief from SP2** <br/>
