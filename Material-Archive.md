@@ -153,7 +153,7 @@ This storyboard shows the plot from two perspectives. The first perspective is t
 
 ***
 
-##Team Charter
+## Team Charter
 
 **Updates for Staging Post 2**<br/>
 While still playing to established strengths from Staging post 1, we redefined the roles of each team member. Breanna and Esha took care of the creative aspect of the storyboards, writing them out after creative brainstorming sessions as a group, and incorporating research feedback from SP1. Krishni took care of editing, revisions, further research, creative brainstorming, and GitHub. Cionna was involved in research, maintaining the team charter, and creative brainstorming. 
