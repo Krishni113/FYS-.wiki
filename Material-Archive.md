@@ -111,3 +111,7 @@ How our collaboration on zoom worked: Our group collaborated using a collective,
 
 **The Team!**
 <img width="1440" alt="Screenshot 2021-02-28 at 2 13 39 PM" src="https://user-images.githubusercontent.com/78928897/109525171-4448f780-7a7f-11eb-9735-c4e2426a8185.png">
+
+***
+
+# Staging Post 2
