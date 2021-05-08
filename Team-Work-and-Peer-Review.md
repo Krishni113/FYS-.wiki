@@ -23,12 +23,12 @@ The things that went well mainly remained the same - discussing and evaluating s
 **Incorporating the De-Brief**\
 This time, we made sure the work was divided more equally among all 4 team members and actively addressed that problem. However, the method of work and flow of the project almost remained the same. The communication aspect of our group improved with time as we grew more fond of one another and became friends outside the classroom.
 
-**Criteria for Evaluation:**\
-* Quality of the work\
-* Completion of the work\
-* Overall contribution to the project\
-* Punctuality in regards to submission\
-* Behavior with other peers\
+**Criteria for Evaluation:**
+* Quality of the work
+* Completion of the work
+* Overall contribution to the project
+* Punctuality in regards to submission
+* Behavior with other peers
 
 **How Do Creative Teams Work Together?**\
 Creative teams aim to produce unique and interesting material in their projects. Hence, they would need to create an environment of motivation and effective communication in order to reach their goal. They can do this by researching and discussing the main essence of the project together, and by trying to take into account everyone's contribution, the project will address a wide scope and cater to a larger set of audiences. I think it is safe to say that our team was a creative team as we fostered an environment for everyone to be comfortable to contribute and give constructive criticism.
