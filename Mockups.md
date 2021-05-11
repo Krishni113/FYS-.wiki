@@ -2,6 +2,7 @@
 https://youtu.be/RwfPWeNCw_M
 
 ## Wireframe
+https://docs.google.com/presentation/d/1_2iugKwwV0LPVmOi0mYaKTZ1v_sQYz3zrG7blBuTMjk/edit#slide=id.gcdfc61b4ab_1_16
 
 ## Final Storyboard
 The concept for our final plot came from research into actual firsthand experiences of women who had snuck into football stadiums in this manner. We read about people like Maryam Shojaei and Yeganeh Rezaian who wrote testimonials in journals like the Washington post about their own experiences sneaking into stadiums and researched Sahar Khoyadri, or #bluegirl, whose disguise and eventual suicide gathered enough global attention to overturning the ban. Some of our inspiration also came from the documentary ‘Offside’ which is about a group of women who also disguise themselves as men and sneak into a stadium together. <br/><br/>Our initial VR concept had the characters get away with their plan - but we decided to have them get caught so as to better explore the perspective of the Iranian authorities, but also to reinforce the seriousness of the ban and the extent of gender based discrimination. <br/><br/> Initial audience feedback was positive. Given below are some of our testimonials:<br/><br/>
